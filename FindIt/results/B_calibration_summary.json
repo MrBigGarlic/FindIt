@@ -1,0 +1,200 @@
+{
+  "seeds": [
+    234071,
+    234072,
+    234073,
+    234074
+  ],
+  "max_pooled_fpr": 0.06,
+  "max_per_pool_fpr": 0.1,
+  "pools": [
+    {
+      "seed": 234071,
+      "registry": 480,
+      "queries": 720,
+      "known": 576,
+      "absent": 144,
+      "scenarios": [
+        "library",
+        "sports",
+        "teaching"
+      ],
+      "reserved_frames": 352,
+      "scoped_id_collisions": 0,
+      "latent_profile_collisions": 0,
+      "repeated_visible_inputs_from_earlier_cohorts": 0,
+      "registry_sha256": "94c97d7566f4499243d3c4413882e98c33d06b5f006afd59fa4b8c54cc2f2e30",
+      "queries_sha256": "aa851e700e3d88a8de7b671f353ffa7138cd3e260a3f79ae2e303cf530143686"
+    },
+    {
+      "seed": 234072,
+      "registry": 480,
+      "queries": 720,
+      "known": 576,
+      "absent": 144,
+      "scenarios": [
+        "library",
+        "sports",
+        "teaching"
+      ],
+      "reserved_frames": 349,
+      "scoped_id_collisions": 0,
+      "latent_profile_collisions": 0,
+      "repeated_visible_inputs_from_earlier_cohorts": 0,
+      "registry_sha256": "dee88a35f2462446a183bcfd0a3ddd6820891e9f5dea4b911c72f61962785710",
+      "queries_sha256": "c848d4c6222ad3e549d3468bee7f817c8d11485315f8d16b681b9327fc1b268a"
+    },
+    {
+      "seed": 234073,
+      "registry": 480,
+      "queries": 720,
+      "known": 576,
+      "absent": 144,
+      "scenarios": [
+        "library",
+        "sports",
+        "teaching"
+      ],
+      "reserved_frames": 362,
+      "scoped_id_collisions": 0,
+      "latent_profile_collisions": 0,
+      "repeated_visible_inputs_from_earlier_cohorts": 0,
+      "registry_sha256": "9e4c1dca4d631a847e8cfa841248b548fa80f9ff11d1228dadb3f0cd17c011ac",
+      "queries_sha256": "19c5537443f65d41892ec499031da2101490861ac66fb051363c08c29bbb967a"
+    },
+    {
+      "seed": 234074,
+      "registry": 480,
+      "queries": 720,
+      "known": 576,
+      "absent": 144,
+      "scenarios": [
+        "library",
+        "sports",
+        "teaching"
+      ],
+      "reserved_frames": 358,
+      "scoped_id_collisions": 0,
+      "latent_profile_collisions": 0,
+      "repeated_visible_inputs_from_earlier_cohorts": 1,
+      "registry_sha256": "a7c18150145779f257d4263fefee814c6df309bd52e7c6713039e9d9369f80b9",
+      "queries_sha256": "52ba7a88e91f979d93459dd8f285ea664e792d51e9228d4f60a61d4f65f1d675"
+    }
+  ],
+  "counts": {
+    "B_fields": {
+      "score_only": [
+        {
+          "seed": 234071,
+          "shown_correct": 132,
+          "false_alerts": 10
+        },
+        {
+          "seed": 234072,
+          "shown_correct": 134,
+          "false_alerts": 7
+        },
+        {
+          "seed": 234073,
+          "shown_correct": 141,
+          "false_alerts": 6
+        },
+        {
+          "seed": 234074,
+          "shown_correct": 126,
+          "false_alerts": 7
+        }
+      ],
+      "score_gap": [
+        {
+          "seed": 234071,
+          "shown_correct": 159,
+          "false_alerts": 8
+        },
+        {
+          "seed": 234072,
+          "shown_correct": 188,
+          "false_alerts": 6
+        },
+        {
+          "seed": 234073,
+          "shown_correct": 160,
+          "false_alerts": 10
+        },
+        {
+          "seed": 234074,
+          "shown_correct": 148,
+          "false_alerts": 9
+        }
+      ]
+    },
+    "B_text": {
+      "score_only": [
+        {
+          "seed": 234071,
+          "shown_correct": 65,
+          "false_alerts": 7
+        },
+        {
+          "seed": 234072,
+          "shown_correct": 77,
+          "false_alerts": 7
+        },
+        {
+          "seed": 234073,
+          "shown_correct": 71,
+          "false_alerts": 4
+        },
+        {
+          "seed": 234074,
+          "shown_correct": 63,
+          "false_alerts": 6
+        }
+      ],
+      "score_gap": [
+        {
+          "seed": 234071,
+          "shown_correct": 81,
+          "false_alerts": 12
+        },
+        {
+          "seed": 234072,
+          "shown_correct": 96,
+          "false_alerts": 10
+        },
+        {
+          "seed": 234073,
+          "shown_correct": 86,
+          "false_alerts": 4
+        },
+        {
+          "seed": 234074,
+          "shown_correct": 88,
+          "false_alerts": 7
+        }
+      ]
+    }
+  },
+  "policies": {
+    "B_fields": {
+      "score_only": {
+        "score": 0.77,
+        "gap": 0
+      },
+      "score_gap": {
+        "score": 0.73,
+        "gap": 0.04
+      }
+    },
+    "B_text": {
+      "score_only": {
+        "score": 0.82,
+        "gap": 0
+      },
+      "score_gap": {
+        "score": 0.78,
+        "gap": 0.04
+      }
+    }
+  }
+}

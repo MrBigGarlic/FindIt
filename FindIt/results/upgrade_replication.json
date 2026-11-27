@@ -1,0 +1,64 @@
+{
+  "paired_changes": {
+    "raw_top5": {
+      "estimate": 0.04513888888888889,
+      "percentile95": [
+        0.019097222222222224,
+        0.07291666666666667
+      ],
+      "clusters": 288
+    },
+    "displayed_top5": {
+      "estimate": -0.03298611111111111,
+      "percentile95": [
+        -0.078125,
+        0.010416666666666666
+      ],
+      "clusters": 288
+    },
+    "absent_alert": {
+      "estimate": -0.04861111111111111,
+      "percentile95": [
+        -0.10416666666666667,
+        0.006944444444444444
+      ],
+      "clusters": 144
+    }
+  },
+  "seed": 234099,
+  "pool": 480,
+  "generator_sha256": "ba7851600bd7dc61c39a175b753e048ec1e9d9ee6b968f0a9fd9113f6bbe0bda",
+  "scope": "Fresh seed declared before seeing model outcomes. Same English synthetic generator, independent resampling, no new human or institution data. No tuning on this sample. No overlapping latent item profiles or IDs with the original, calibration, or interim replication data. Prior course test was used in earlier iterations.",
+  "B_fields": {
+    "baseline": {
+      "policy": {
+        "score": 0.64,
+        "gap": 0.04
+      },
+      "known": 576,
+      "absent": 144,
+      "raw_hits": 492,
+      "shown_hits": 196,
+      "false_alerts": 17,
+      "recall5": 0.8541666666666666,
+      "mrr": 0.6753984365556105,
+      "shown_recall5": 0.3402777777777778,
+      "fpr": 0.11805555555555555
+    },
+    "updated": {
+      "policy": {
+        "score": 0.73,
+        "gap": 0.04
+      },
+      "known": 576,
+      "absent": 144,
+      "raw_hits": 518,
+      "shown_hits": 177,
+      "false_alerts": 10,
+      "recall5": 0.8993055555555556,
+      "mrr": 0.7572835363363919,
+      "shown_recall5": 0.3072916666666667,
+      "fpr": 0.06944444444444445
+    }
+  }
+}

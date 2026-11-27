@@ -1,0 +1,11 @@
+{
+  "raw_recall5_difference": 0.10243055555555555,
+  "ci_95_percentile": [
+    0.06944444444444445,
+    0.13541666666666666
+  ],
+  "unit": "matched target item; both reports move together",
+  "clusters": 288,
+  "bootstrap_reps": 10000,
+  "scope": "Descriptive sampling uncertainty within this synthetic generator, conditional on the registry."
+}

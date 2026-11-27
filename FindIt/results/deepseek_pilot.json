@@ -1,0 +1,283 @@
+{
+  "model": "deepseek-flash",
+  "sampling_seed": 234027,
+  "scope": "Paired synthetic pilot, 12 known and 4 absent, metadata enabled. Both methods use the same local shortlist. Requests are serial and timing includes network time for the API.",
+  "summary": {
+    "B": {
+      "known": 12,
+      "absent": 4,
+      "shown_correct": 5,
+      "false_alerts": 1,
+      "median_seconds": 0.004
+    },
+    "D": {
+      "known": 12,
+      "absent": 4,
+      "shown_correct": 12,
+      "false_alerts": 2,
+      "median_seconds": 1.7945
+    }
+  },
+  "queries": [
+    {
+      "query_id": "Q-7192EC4",
+      "target_id": "F-AB7E2F4",
+      "B": {
+        "shown": [
+          "F-AB7E2F4",
+          "F-B553828",
+          "F-AF1E215",
+          "F-2B7E158",
+          "F-65333AE"
+        ],
+        "seconds": 0.603
+      },
+      "D": {
+        "shown": [
+          "F-AB7E2F4"
+        ],
+        "seconds": 1.534
+      }
+    },
+    {
+      "query_id": "Q-D82AC20",
+      "target_id": "F-A071C2F",
+      "B": {
+        "shown": [
+          "F-A071C2F",
+          "F-4B9474B",
+          "F-C307B3C",
+          "F-4F1BD50",
+          "F-04CAEA2"
+        ],
+        "seconds": 0.003
+      },
+      "D": {
+        "shown": [
+          "F-A071C2F"
+        ],
+        "seconds": 1.631
+      }
+    },
+    {
+      "query_id": "Q-4BFBEEC",
+      "target_id": "F-7B8BA52",
+      "B": {
+        "shown": [],
+        "seconds": 0.01
+      },
+      "D": {
+        "shown": [
+          "F-7B8BA52",
+          "F-18607A9"
+        ],
+        "seconds": 1.828
+      }
+    },
+    {
+      "query_id": "Q-9C05745",
+      "target_id": null,
+      "B": {
+        "shown": [],
+        "seconds": 0.004
+      },
+      "D": {
+        "shown": [],
+        "seconds": 1.509
+      }
+    },
+    {
+      "query_id": "Q-9D59A29",
+      "target_id": null,
+      "B": {
+        "shown": [],
+        "seconds": 0.004
+      },
+      "D": {
+        "shown": [
+          "F-C38C344"
+        ],
+        "seconds": 2.295
+      }
+    },
+    {
+      "query_id": "Q-6F55EDA",
+      "target_id": "F-3AB788D",
+      "B": {
+        "shown": [],
+        "seconds": 0.004
+      },
+      "D": {
+        "shown": [
+          "F-3AB788D"
+        ],
+        "seconds": 1.881
+      }
+    },
+    {
+      "query_id": "Q-B7BAD7F",
+      "target_id": "F-CC05498",
+      "B": {
+        "shown": [
+          "F-CC05498",
+          "F-AEC6647",
+          "F-0B06BCB",
+          "F-16D217F",
+          "F-4213478"
+        ],
+        "seconds": 0.004
+      },
+      "D": {
+        "shown": [
+          "F-CC05498",
+          "F-AEC6647"
+        ],
+        "seconds": 1.711
+      }
+    },
+    {
+      "query_id": "Q-52594DA",
+      "target_id": "F-0B910F7",
+      "B": {
+        "shown": [],
+        "seconds": 0.005
+      },
+      "D": {
+        "shown": [
+          "F-0B910F7",
+          "F-792DC14"
+        ],
+        "seconds": 1.704
+      }
+    },
+    {
+      "query_id": "Q-6BC9799",
+      "target_id": null,
+      "B": {
+        "shown": [],
+        "seconds": 0.006
+      },
+      "D": {
+        "shown": [],
+        "seconds": 1.645
+      }
+    },
+    {
+      "query_id": "Q-DE1DA29",
+      "target_id": "F-0B9B373",
+      "B": {
+        "shown": [],
+        "seconds": 0.006
+      },
+      "D": {
+        "shown": [
+          "F-0B9B373"
+        ],
+        "seconds": 2.18
+      }
+    },
+    {
+      "query_id": "Q-0C6D607",
+      "target_id": "F-146B5F7",
+      "B": {
+        "shown": [],
+        "seconds": 0.005
+      },
+      "D": {
+        "shown": [
+          "F-146B5F7"
+        ],
+        "seconds": 1.356
+      }
+    },
+    {
+      "query_id": "Q-2E0D028",
+      "target_id": "F-5414440",
+      "B": {
+        "shown": [],
+        "seconds": 0.006
+      },
+      "D": {
+        "shown": [
+          "F-5414440"
+        ],
+        "seconds": 1.827
+      }
+    },
+    {
+      "query_id": "Q-E724AC0",
+      "target_id": null,
+      "B": {
+        "shown": [
+          "F-9284877",
+          "F-1D3343A",
+          "F-0332599",
+          "F-65333AE",
+          "F-7B7878A"
+        ],
+        "seconds": 0.004
+      },
+      "D": {
+        "shown": [
+          "F-9284877"
+        ],
+        "seconds": 1.797
+      }
+    },
+    {
+      "query_id": "Q-5E00650",
+      "target_id": "F-9C32332",
+      "B": {
+        "shown": [
+          "F-9C32332",
+          "F-3E068E7",
+          "F-AD54E47",
+          "F-D06B339",
+          "F-A957572"
+        ],
+        "seconds": 0.003
+      },
+      "D": {
+        "shown": [
+          "F-9C32332"
+        ],
+        "seconds": 2.115
+      }
+    },
+    {
+      "query_id": "Q-2975053",
+      "target_id": "F-9BF7C95",
+      "B": {
+        "shown": [],
+        "seconds": 0.004
+      },
+      "D": {
+        "shown": [
+          "F-9BF7C95",
+          "F-2415F06"
+        ],
+        "seconds": 1.792
+      }
+    },
+    {
+      "query_id": "Q-2727652",
+      "target_id": "F-B8BBB07",
+      "B": {
+        "shown": [
+          "F-B8BBB07",
+          "F-35C8D4F",
+          "F-296ED68",
+          "F-166EBDD",
+          "F-570DD9B"
+        ],
+        "seconds": 0.004
+      },
+      "D": {
+        "shown": [
+          "F-B8BBB07"
+        ],
+        "seconds": 3.551
+      }
+    }
+  ]
+}

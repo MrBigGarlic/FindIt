@@ -1,0 +1,14 @@
+/*
+!/.gitignore
+!/README.md
+!/Configure_DeepSeek.command
+!/FindIt/
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.env
+*.pem
+*.key

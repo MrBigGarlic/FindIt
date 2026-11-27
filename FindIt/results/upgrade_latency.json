@@ -1,0 +1,93 @@
+{
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.12.5",
+  "numpy": "2.5.4",
+  "onnxruntime": "1.32.0",
+  "records": 480,
+  "query_sample": 96,
+  "query_seed": 20261121,
+  "unit": "milliseconds",
+  "methodology": "Two fresh interpreters per mode, mirrored execution order. updated uses the distributed registry index; updated_fresh disables it to force encoding. Normal rank() top 5 with metadata, warmed index, cleared query cache then immediate repeat. Build includes first ONNX import and registry indexing; disk reads can use the OS filesystem cache. Excludes webserver and rendering.",
+  "rows": [
+    {
+      "version": "baseline",
+      "method": "A",
+      "index_build_ms": 13.481333,
+      "first_query_ms": 0.8130415,
+      "uncached_ms": {
+        "n": 192,
+        "median_ms": 1.3775415,
+        "p95_ms": 1.796667
+      },
+      "repeat_ms": {
+        "n": 192,
+        "median_ms": 1.3427085,
+        "p95_ms": 1.617083
+      }
+    },
+    {
+      "version": "updated",
+      "method": "A",
+      "index_build_ms": 13.751999999999999,
+      "first_query_ms": 0.1764375,
+      "uncached_ms": {
+        "n": 192,
+        "median_ms": 0.5665,
+        "p95_ms": 0.767458
+      },
+      "repeat_ms": {
+        "n": 192,
+        "median_ms": 0.035604,
+        "p95_ms": 0.04625
+      }
+    },
+    {
+      "version": "baseline",
+      "method": "B",
+      "index_build_ms": 1477.983,
+      "first_query_ms": 1.9703335,
+      "uncached_ms": {
+        "n": 192,
+        "median_ms": 3.695062,
+        "p95_ms": 4.511
+      },
+      "repeat_ms": {
+        "n": 192,
+        "median_ms": 3.646646,
+        "p95_ms": 4.466
+      }
+    },
+    {
+      "version": "updated",
+      "method": "B",
+      "index_build_ms": 377.1168125,
+      "first_query_ms": 1.6139165,
+      "uncached_ms": {
+        "n": 192,
+        "median_ms": 2.1565000000000003,
+        "p95_ms": 2.746458
+      },
+      "repeat_ms": {
+        "n": 192,
+        "median_ms": 0.044104,
+        "p95_ms": 0.059625
+      }
+    },
+    {
+      "version": "updated_fresh",
+      "method": "B",
+      "index_build_ms": 1151.7861665,
+      "first_query_ms": 1.1390419999999999,
+      "uncached_ms": {
+        "n": 192,
+        "median_ms": 2.1040419999999997,
+        "p95_ms": 2.756792
+      },
+      "repeat_ms": {
+        "n": 192,
+        "median_ms": 0.0455625,
+        "p95_ms": 0.060208
+      }
+    }
+  ]
+}

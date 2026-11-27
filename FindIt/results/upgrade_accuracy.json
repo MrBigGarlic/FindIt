@@ -1,0 +1,28 @@
+{
+  "baseline": {
+    "known": 288,
+    "absent": 72,
+    "raw_hits": 255,
+    "shown_hits": 87,
+    "false_alerts": 6,
+    "rank_1": 159,
+    "mrr": 0.6990809441427998,
+    "policy": {
+      "score": 0.64,
+      "gap": 0.04
+    }
+  },
+  "updated": {
+    "known": 288,
+    "absent": 72,
+    "raw_hits": 264,
+    "shown_hits": 65,
+    "false_alerts": 2,
+    "rank_1": 172,
+    "mrr": 0.7343033514234495,
+    "policy": {
+      "score": 0.75,
+      "gap": 0.02
+    }
+  }
+}

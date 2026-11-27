@@ -1,0 +1,40 @@
+{
+  "dev": {
+    "query_count": 240,
+    "record_count": 240,
+    "repeated_registry_text": 1,
+    "repeated_query_text": 0,
+    "repeated_registry_full_input": 0,
+    "repeated_query_full_input": 0,
+    "matched": 192,
+    "matched_with_compatible_rival": 72,
+    "matched_with_semantically_identical_rival": 0,
+    "known_day_pairs": 122,
+    "day_disagreements": 53,
+    "unmatched": 48,
+    "unmatched_with_compatible_record": 11,
+    "unmatched_with_full_corroboration": 1,
+    "known_location_pairs": 104,
+    "location_disagreements": 14
+  },
+  "test": {
+    "query_count": 720,
+    "record_count": 480,
+    "repeated_registry_text": 0,
+    "repeated_query_text": 3,
+    "repeated_registry_full_input": 0,
+    "repeated_query_full_input": 0,
+    "matched": 576,
+    "known_day_pairs": 315,
+    "day_disagreements": 123,
+    "matched_with_compatible_rival": 230,
+    "matched_with_semantically_identical_rival": 0,
+    "unmatched": 144,
+    "unmatched_with_compatible_record": 37,
+    "unmatched_with_full_corroboration": 10,
+    "known_location_pairs": 333,
+    "location_disagreements": 64
+  },
+  "registry_identical_text_overlapping_splits": 0,
+  "queries_identical_text_overlapping_splits": 0
+}

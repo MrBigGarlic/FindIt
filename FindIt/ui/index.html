@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#233665">
+  <title>FindIt · Campus lost and found</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/demo.css">
+  <script defer src="/demo.js"></script>
+</head>
+<body>
+  <a class="skip" href="#lookup">Skip to search</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <div class="wordmark"><i class="tag" aria-hidden="true"></i>FindIt<span>.</span></div>
+      <span class="division">Campus lost and found</span>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="heading">
+      <div><h1>Find a lost item<span>.</span></h1>
+        <p>Describe what you remember to search the campus registry.</p>
+      </div>
+    </div>
+    <div class="workspace">
+      <section class="card controls" aria-labelledby="form-heading">
+        <div class="card-head"><h2 id="form-heading">Your report</h2></div>
+        <form id="lookup">
+          <label for="description">What did you lose?</label>
+          <textarea id="description" required maxlength="1000" rows="3" placeholder="Describe the item, a distinctive mark or a sticker."></textarea>
+          <details id="examples">
+            <summary>Browse example reports</summary>
+            <label for="sample">Example report</label><select id="sample"></select>
+            <button class="light" type="button" id="load">Use this report</button>
+          </details>
+          <fieldset class="models" aria-describedby="model-help"><legend>Search model</legend>
+            <div class="model-options">
+              <label><input type="radio" name="method" value="A"><span>Keywords</span></label>
+              <label><input type="radio" name="method" value="B" checked><span>MiniLM</span></label>
+              <label><input type="radio" name="method" value="D"><span>DeepSeek Flash</span></label>
+            </div>
+            <p id="model-help">MiniLM ranks the registry on this computer.</p>
+          </fieldset>
+          <label class="check"><input type="checkbox" id="metadata" checked> Use available item details</label>
+          <fieldset id="fields"><legend>Optional item details</legend><div class="two">
+            <div><label for="category">Category</label><select id="category"></select></div>
+            <div><label for="colour">Colour</label><select id="colour"></select></div>
+            <div><label for="location">Location</label><select id="location"></select></div>
+            <div><label for="day">Day in sample timeline</label><input id="day" type="number" min="0" max="365" placeholder="Unknown"></div>
+          </div></fieldset>
+          <button id="search" class="primary" type="submit" disabled>Search the registry <kbd id="shortcut" aria-hidden="true">Ctrl ↵</kbd></button>
+        </form>
+      </section>
+      <section class="results" id="results" aria-labelledby="result-heading" aria-busy="false">
+        <div class="result-header"><h2 id="result-heading" tabindex="-1">Candidate records</h2><span id="count"></span></div>
+        <div class="message" id="message" data-state="idle">
+          <div class="index-mark" aria-hidden="true"><i></i></div>
+          <p id="notice" role="status">Search for an item to see possible matches here.</p>
+          <div class="options">
+            <button type="button" class="light" id="followup" hidden></button>
+            <button type="button" class="browse" id="browse" hidden>Browse tentative matches</button>
+          </div>
+        </div>
+        <dl id="metrics" hidden></dl>
+        <ol id="list"></ol>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

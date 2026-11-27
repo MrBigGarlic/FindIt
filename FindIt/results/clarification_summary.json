@@ -1,0 +1,76 @@
+{
+  "split": "test",
+  "pool_size": 480,
+  "gate": {
+    "score": 0.73,
+    "gap": 0.04
+  },
+  "model": "B_fields",
+  "all": {
+    "queries": 720,
+    "initial_warning": 658,
+    "asked": 658,
+    "answerable": 389,
+    "before_shown": 62,
+    "after_shown": 91,
+    "fields_asked": {
+      "colour": 99,
+      "day": 264,
+      "category": 72,
+      "location": 223
+    },
+    "fields_answered": {
+      "colour": 57,
+      "day": 145,
+      "category": 44,
+      "location": 143
+    }
+  },
+  "matched": {
+    "queries": 576,
+    "initial_warning": 517,
+    "asked": 517,
+    "answerable": 302,
+    "before_shown": 59,
+    "after_shown": 87,
+    "fields_asked": {
+      "colour": 81,
+      "day": 211,
+      "category": 46,
+      "location": 179
+    },
+    "fields_answered": {
+      "colour": 47,
+      "day": 117,
+      "category": 26,
+      "location": 112
+    }
+  },
+  "unmatched": {
+    "queries": 144,
+    "initial_warning": 141,
+    "asked": 141,
+    "answerable": 87,
+    "before_shown": 3,
+    "after_shown": 4,
+    "fields_asked": {
+      "day": 53,
+      "colour": 18,
+      "location": 44,
+      "category": 26
+    },
+    "fields_answered": {
+      "day": 28,
+      "colour": 10,
+      "location": 31,
+      "category": 18
+    }
+  },
+  "initial_correct_displays": 53,
+  "final_correct_displays": 79,
+  "rescued_correct_displays": 26,
+  "new_incorrect_displays_on_matched": 2,
+  "initial_false_alerts": 3,
+  "final_false_alerts": 4,
+  "introduced_false_alerts": 1
+}

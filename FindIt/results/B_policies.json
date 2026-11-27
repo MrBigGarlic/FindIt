@@ -1,0 +1,22 @@
+{
+  "B_fields": {
+    "score_only": {
+      "score": 0.77,
+      "gap": 0
+    },
+    "score_gap": {
+      "score": 0.73,
+      "gap": 0.04
+    }
+  },
+  "B_text": {
+    "score_only": {
+      "score": 0.82,
+      "gap": 0
+    },
+    "score_gap": {
+      "score": 0.78,
+      "gap": 0.04
+    }
+  }
+}

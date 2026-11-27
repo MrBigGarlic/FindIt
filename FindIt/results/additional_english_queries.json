@@ -1,0 +1,777 @@
+{
+  "method": "15 new synthetic English paraphrases of deterministically selected existing found items (five per setting); 6 invented absent items; selected and written before evaluating the new system. One fixed candidate registry. Small author-written diagnostic, not independent human reports. Neither fitting nor headline test used these queries.",
+  "previous": {
+    "known": 15,
+    "absent": 6,
+    "raw": 14,
+    "shown": 7,
+    "false_alerts": 0,
+    "rows": [
+      {
+        "target": "F-1B4EC6E",
+        "query": {
+          "text": "My drinks bottle has a little cloud on it and a ring-shaped discolouration.",
+          "category": null,
+          "colour": null,
+          "location": "quiet floor",
+          "day": null
+        },
+        "top5": [
+          "F-1B4EC6E",
+          "F-480E22D",
+          "F-B05F2B2",
+          "F-985E362",
+          "F-DC7E842"
+        ],
+        "shown": false
+      },
+      {
+        "target": "F-BFD8527",
+        "query": {
+          "text": "I left the zip case for my pens; it's charcoal and has a fish on it. There are two blue dots.",
+          "category": null,
+          "colour": "grey",
+          "location": null,
+          "day": null
+        },
+        "top5": [
+          "F-BFD8527",
+          "F-B03257B",
+          "F-61BF801",
+          "F-9D070DD",
+          "F-6583E51"
+        ],
+        "shown": false
+      },
+      {
+        "target": "F-BBB6E7D",
+        "query": {
+          "text": "I splashed some pink paint on my grey stationery case. Also has a little ocean wave.",
+          "category": null,
+          "colour": null,
+          "location": "reading room",
+          "day": null
+        },
+        "top5": [
+          "F-BBB6E7D",
+          "F-BA3B7EB",
+          "F-1B4EC6E",
+          "F-B4305A4",
+          "F-254D303"
+        ],
+        "shown": false
+      },
+      {
+        "target": "F-08AB6BC",
+        "query": {
+          "text": "The red flask with the kitty on the side is mine. The long scrape runs at an angle.",
+          "category": "bottle",
+          "colour": "red",
+          "location": null,
+          "day": 7
+        },
+        "top5": [
+          "F-08AB6BC",
+          "F-3760D1B",
+          "F-18607A9",
+          "F-DC7E842",
+          "F-7B8BA52"
+        ],
+        "shown": true
+      },
+      {
+        "target": "F-E6F1074",
+        "query": {
+          "text": "I think I left my portable charger downstairs. There's a wave on it and a jagged pen line.",
+          "category": null,
+          "colour": null,
+          "location": null,
+          "day": null
+        },
+        "top5": [
+          "F-3BFB768",
+          "F-842DF30",
+          "F-F9C0C75",
+          "F-3D0812C",
+          "F-1C1837F"
+        ],
+        "shown": false
+      },
+      {
+        "target": "F-9943777",
+        "query": {
+          "text": "Missing my black tub that I take food in. I stuck a fish on it and there are two ink dots.",
+          "category": null,
+          "colour": "black",
+          "location": null,
+          "day": null
+        },
+        "top5": [
+          "F-9943777",
+          "F-A0CCB7B",
+          "F-1CDB24F",
+          "F-FB0CE58",
+          "F-812D5EC"
+        ],
+        "shown": true
+      },
+      {
+        "target": "F-FB0CE58",
+        "query": {
+          "text": "My food container has a long slash across it. Last had it at the seminar.",
+          "category": "lunch box",
+          "colour": null,
+          "location": "seminar room",
+          "day": 4
+        },
+        "top5": [
+          "F-FB0CE58",
+          "F-9943777",
+          "F-812D5EC",
+          "F-1CDB24F",
+          "F-E3E13EF"
+        ],
+        "shown": true
+      },
+      {
+        "target": "F-61AC75B",
+        "query": {
+          "text": "Someone seen my red case with the cycling sticker? It holds pens. One corner looks worn.",
+          "category": null,
+          "colour": null,
+          "location": "computer lab",
+          "day": null
+        },
+        "top5": [
+          "F-2900895",
+          "F-61AC75B",
+          "F-E9EFF26",
+          "F-0E0DB84",
+          "F-0CB5292"
+        ],
+        "shown": false
+      },
+      {
+        "target": "F-254D303",
+        "query": {
+          "text": "The holder for my reading glasses has an ocean wave on it and a jagged line drawn beside it.",
+          "category": null,
+          "colour": null,
+          "location": null,
+          "day": 9
+        },
+        "top5": [
+          "F-254D303",
+          "F-BF64856",
+          "F-7B72F3F",
+          "F-BFE991C",
+          "F-B4305A4"
+        ],
+        "shown": false
+      },
+      {
+        "target": "F-0A48DF3",
+        "query": {
+          "text": "The grey bag I carry pens in has a cloud on it.",
+          "category": null,
+          "colour": "grey",
+          "location": null,
+          "day": null
+        },
+        "top5": [
+          "F-0A48DF3",
+          "F-EE8579D",
+          "F-E36DAA6",
+          "F-22EEFFA",
+          "F-9D070DD"
+        ],
+        "shown": true
+      },
+      {
+        "target": "F-3594E7B",
+        "query": {
+          "text": "Forgot my spare phone battery at the gym. Black, with a heart and one battered corner.",
+          "category": null,
+          "colour": null,
+          "location": "fitness room",
+          "day": null
+        },
+        "top5": [
+          "F-0C76596",
+          "F-3594E7B",
+          "F-34CD233",
+          "F-473CBBF",
+          "F-3057139"
+        ],
+        "shown": false
+      },
+      {
+        "target": "F-0D45D93",
+        "query": {
+          "text": "My mouse still has bits of a torn price tag plus a cloud sticker.",
+          "category": null,
+          "colour": "grey",
+          "location": null,
+          "day": 2
+        },
+        "top5": [
+          "F-0D45D93",
+          "F-297197B",
+          "F-E2D36D3",
+          "F-07C7B7D",
+          "F-70FCE84"
+        ],
+        "shown": true
+      },
+      {
+        "target": "F-4F1BD50",
+        "query": {
+          "text": "I repaired my food tub with silvery tape. Look for a cat decal.",
+          "category": "lunch box",
+          "colour": null,
+          "location": "changing area",
+          "day": null
+        },
+        "top5": [
+          "F-4F1BD50",
+          "F-A071C2F",
+          "F-E3E13EF",
+          "F-88A8C6D",
+          "F-08AB6BC"
+        ],
+        "shown": true
+      },
+      {
+        "target": "F-E9EFF26",
+        "query": {
+          "text": "There are three straight lines by the bicycle sticker on my red pencil bag.",
+          "category": null,
+          "colour": null,
+          "location": null,
+          "day": null
+        },
+        "top5": [
+          "F-E9EFF26",
+          "F-61AC75B",
+          "F-B085F3F",
+          "F-2900895",
+          "F-49F4E6D"
+        ],
+        "shown": true
+      },
+      {
+        "target": "F-84A2658",
+        "query": {
+          "text": "Lost a green portable phone charger with a heart on it after I got changed.",
+          "category": null,
+          "colour": null,
+          "location": "changing area",
+          "day": null
+        },
+        "top5": [
+          "F-63784D8",
+          "F-580414A",
+          "F-84A2658",
+          "F-3BFB768",
+          "F-842DF30"
+        ],
+        "shown": false
+      },
+      {
+        "target": null,
+        "query": {
+          "text": "Small bronze wind-up alarm clock. One of the bells is loose.",
+          "category": null,
+          "colour": null,
+          "location": null,
+          "day": null
+        },
+        "top5": [
+          "F-C5EC5FD",
+          "F-842DF30",
+          "F-783A56A",
+          "F-B19A0C5",
+          "F-9AF45CF"
+        ],
+        "shown": false
+      },
+      {
+        "target": null,
+        "query": {
+          "text": "I'm missing a foldable music stand in a navy canvas sleeve.",
+          "category": null,
+          "colour": null,
+          "location": "seminar room",
+          "day": null
+        },
+        "top5": [
+          "F-61BF801",
+          "F-C38C344",
+          "F-A7D5E5C",
+          "F-49CFE61",
+          "F-22EEFFA"
+        ],
+        "shown": false
+      },
+      {
+        "target": null,
+        "query": {
+          "text": "Lost my coral lunch tub; the lid has a large brass hinge and a chessboard print.",
+          "category": "lunch box",
+          "colour": null,
+          "location": null,
+          "day": null
+        },
+        "top5": [
+          "F-4B9474B",
+          "F-B61EE28",
+          "F-812D5EC",
+          "F-1776BA2",
+          "F-56569A8"
+        ],
+        "shown": false
+      },
+      {
+        "target": null,
+        "query": {
+          "text": "My purple insulated bottle has a cork stopper and a silver dragon engraved on its base.",
+          "category": "bottle",
+          "colour": null,
+          "location": null,
+          "day": null
+        },
+        "top5": [
+          "F-DC7E842",
+          "F-ABB9665",
+          "F-985E362",
+          "F-D98D022",
+          "F-A2149D2"
+        ],
+        "shown": false
+      },
+      {
+        "target": null,
+        "query": {
+          "text": "Has anyone seen a wooden recorder with a frayed maroon cord?",
+          "category": null,
+          "colour": null,
+          "location": null,
+          "day": 6
+        },
+        "top5": [
+          "F-61BF801",
+          "F-9B9B3AA",
+          "F-0E0DB84",
+          "F-22EEFFA",
+          "F-35685EC"
+        ],
+        "shown": false
+      },
+      {
+        "target": null,
+        "query": {
+          "text": "Blue stationery pouch with a metal pineapple charm and a paw print embroidered into its side.",
+          "category": "pencil case",
+          "colour": "blue",
+          "location": null,
+          "day": null
+        },
+        "top5": [
+          "F-1781148",
+          "F-6583E51",
+          "F-7EBCAB3",
+          "F-239B299",
+          "F-B6634C6"
+        ],
+        "shown": false
+      }
+    ]
+  },
+  "updated": {
+    "known": 15,
+    "absent": 6,
+    "raw": 14,
+    "shown": 3,
+    "false_alerts": 0,
+    "rows": [
+      {
+        "target": "F-1B4EC6E",
+        "query": {
+          "text": "My drinks bottle has a little cloud on it and a ring-shaped discolouration.",
+          "category": null,
+          "colour": null,
+          "location": "quiet floor",
+          "day": null
+        },
+        "top5": [
+          "F-985E362",
+          "F-E0E007A",
+          "F-B05F2B2",
+          "F-480E22D",
+          "F-1B4EC6E"
+        ],
+        "shown": false
+      },
+      {
+        "target": "F-BFD8527",
+        "query": {
+          "text": "I left the zip case for my pens; it's charcoal and has a fish on it. There are two blue dots.",
+          "category": null,
+          "colour": "grey",
+          "location": null,
+          "day": null
+        },
+        "top5": [
+          "F-BFD8527",
+          "F-AD00F79",
+          "F-0211CE6",
+          "F-810322A",
+          "F-9D070DD"
+        ],
+        "shown": false
+      },
+      {
+        "target": "F-BBB6E7D",
+        "query": {
+          "text": "I splashed some pink paint on my grey stationery case. Also has a little ocean wave.",
+          "category": null,
+          "colour": null,
+          "location": "reading room",
+          "day": null
+        },
+        "top5": [
+          "F-BBB6E7D",
+          "F-C38C344",
+          "F-8E9B167",
+          "F-A8705BB",
+          "F-D551035"
+        ],
+        "shown": false
+      },
+      {
+        "target": "F-08AB6BC",
+        "query": {
+          "text": "The red flask with the kitty on the side is mine. The long scrape runs at an angle.",
+          "category": "bottle",
+          "colour": "red",
+          "location": null,
+          "day": 7
+        },
+        "top5": [
+          "F-08AB6BC",
+          "F-18607A9",
+          "F-3760D1B",
+          "F-653375C",
+          "F-7B8BA52"
+        ],
+        "shown": true
+      },
+      {
+        "target": "F-E6F1074",
+        "query": {
+          "text": "I think I left my portable charger downstairs. There's a wave on it and a jagged pen line.",
+          "category": null,
+          "colour": null,
+          "location": null,
+          "day": null
+        },
+        "top5": [
+          "F-3BFB768",
+          "F-F83BCE8",
+          "F-B7F2AB4",
+          "F-842DF30",
+          "F-3D0812C"
+        ],
+        "shown": false
+      },
+      {
+        "target": "F-9943777",
+        "query": {
+          "text": "Missing my black tub that I take food in. I stuck a fish on it and there are two ink dots.",
+          "category": null,
+          "colour": "black",
+          "location": null,
+          "day": null
+        },
+        "top5": [
+          "F-9943777",
+          "F-812D5EC",
+          "F-A0CCB7B",
+          "F-1CDB24F",
+          "F-FB0CE58"
+        ],
+        "shown": false
+      },
+      {
+        "target": "F-FB0CE58",
+        "query": {
+          "text": "My food container has a long slash across it. Last had it at the seminar.",
+          "category": "lunch box",
+          "colour": null,
+          "location": "seminar room",
+          "day": 4
+        },
+        "top5": [
+          "F-FB0CE58",
+          "F-812D5EC",
+          "F-1CDB24F",
+          "F-9943777",
+          "F-82D0041"
+        ],
+        "shown": false
+      },
+      {
+        "target": "F-61AC75B",
+        "query": {
+          "text": "Someone seen my red case with the cycling sticker? It holds pens. One corner looks worn.",
+          "category": null,
+          "colour": null,
+          "location": "computer lab",
+          "day": null
+        },
+        "top5": [
+          "F-61AC75B",
+          "F-2900895",
+          "F-0E0DB84",
+          "F-4830F2B",
+          "F-0CB5292"
+        ],
+        "shown": false
+      },
+      {
+        "target": "F-254D303",
+        "query": {
+          "text": "The holder for my reading glasses has an ocean wave on it and a jagged line drawn beside it.",
+          "category": null,
+          "colour": null,
+          "location": null,
+          "day": 9
+        },
+        "top5": [
+          "F-7B72F3F",
+          "F-BF64856",
+          "F-254D303",
+          "F-645829C",
+          "F-B599649"
+        ],
+        "shown": false
+      },
+      {
+        "target": "F-0A48DF3",
+        "query": {
+          "text": "The grey bag I carry pens in has a cloud on it.",
+          "category": null,
+          "colour": "grey",
+          "location": null,
+          "day": null
+        },
+        "top5": [
+          "F-0A48DF3",
+          "F-EE8579D",
+          "F-35685EC",
+          "F-22EEFFA",
+          "F-BFD8527"
+        ],
+        "shown": false
+      },
+      {
+        "target": "F-3594E7B",
+        "query": {
+          "text": "Forgot my spare phone battery at the gym. Black, with a heart and one battered corner.",
+          "category": null,
+          "colour": null,
+          "location": "fitness room",
+          "day": null
+        },
+        "top5": [
+          "F-3594E7B",
+          "F-FCD8402",
+          "F-9AF45CF",
+          "F-13B4A7D",
+          "F-2A914A0"
+        ],
+        "shown": false
+      },
+      {
+        "target": "F-0D45D93",
+        "query": {
+          "text": "My mouse still has bits of a torn price tag plus a cloud sticker.",
+          "category": null,
+          "colour": "grey",
+          "location": null,
+          "day": 2
+        },
+        "top5": [
+          "F-0D45D93",
+          "F-297197B",
+          "F-E2D36D3",
+          "F-07C7B7D",
+          "F-36C3894"
+        ],
+        "shown": true
+      },
+      {
+        "target": "F-4F1BD50",
+        "query": {
+          "text": "I repaired my food tub with silvery tape. Look for a cat decal.",
+          "category": "lunch box",
+          "colour": null,
+          "location": "changing area",
+          "day": null
+        },
+        "top5": [
+          "F-4F1BD50",
+          "F-A071C2F",
+          "F-31982A3",
+          "F-E3E13EF",
+          "F-DB622F2"
+        ],
+        "shown": false
+      },
+      {
+        "target": "F-E9EFF26",
+        "query": {
+          "text": "There are three straight lines by the bicycle sticker on my red pencil bag.",
+          "category": null,
+          "colour": null,
+          "location": null,
+          "day": null
+        },
+        "top5": [
+          "F-E9EFF26",
+          "F-61AC75B",
+          "F-8A9A23F",
+          "F-7B8BA52",
+          "F-2900895"
+        ],
+        "shown": true
+      },
+      {
+        "target": "F-84A2658",
+        "query": {
+          "text": "Lost a green portable phone charger with a heart on it after I got changed.",
+          "category": null,
+          "colour": null,
+          "location": "changing area",
+          "day": null
+        },
+        "top5": [
+          "F-84A2658",
+          "F-63784D8",
+          "F-580414A",
+          "F-98FA03A",
+          "F-3D0812C"
+        ],
+        "shown": false
+      },
+      {
+        "target": null,
+        "query": {
+          "text": "Small bronze wind-up alarm clock. One of the bells is loose.",
+          "category": null,
+          "colour": null,
+          "location": null,
+          "day": null
+        },
+        "top5": [
+          "F-C5EC5FD",
+          "F-0C76596",
+          "F-DD26598",
+          "F-9AF45CF",
+          "F-783A56A"
+        ],
+        "shown": false
+      },
+      {
+        "target": null,
+        "query": {
+          "text": "I'm missing a foldable music stand in a navy canvas sleeve.",
+          "category": null,
+          "colour": null,
+          "location": "seminar room",
+          "day": null
+        },
+        "top5": [
+          "F-61BF801",
+          "F-0211CE6",
+          "F-AD00F79",
+          "F-31982A3",
+          "F-0C76596"
+        ],
+        "shown": false
+      },
+      {
+        "target": null,
+        "query": {
+          "text": "Lost my coral lunch tub; the lid has a large brass hinge and a chessboard print.",
+          "category": "lunch box",
+          "colour": null,
+          "location": null,
+          "day": null
+        },
+        "top5": [
+          "F-DB622F2",
+          "F-A071C2F",
+          "F-B61EE28",
+          "F-67A2E56",
+          "F-812D5EC"
+        ],
+        "shown": false
+      },
+      {
+        "target": null,
+        "query": {
+          "text": "My purple insulated bottle has a cork stopper and a silver dragon engraved on its base.",
+          "category": "bottle",
+          "colour": null,
+          "location": null,
+          "day": null
+        },
+        "top5": [
+          "F-480E22D",
+          "F-985E362",
+          "F-B05F2B2",
+          "F-ABB9665",
+          "F-DC7E842"
+        ],
+        "shown": false
+      },
+      {
+        "target": null,
+        "query": {
+          "text": "Has anyone seen a wooden recorder with a frayed maroon cord?",
+          "category": null,
+          "colour": null,
+          "location": null,
+          "day": 6
+        },
+        "top5": [
+          "F-9B9B3AA",
+          "F-61BF801",
+          "F-0E0DB84",
+          "F-9EBA22E",
+          "F-22EEFFA"
+        ],
+        "shown": false
+      },
+      {
+        "target": null,
+        "query": {
+          "text": "Blue stationery pouch with a metal pineapple charm and a paw print embroidered into its side.",
+          "category": "pencil case",
+          "colour": "blue",
+          "location": null,
+          "day": null
+        },
+        "top5": [
+          "F-6583E51",
+          "F-1781148",
+          "F-5330754",
+          "F-7EBCAB3",
+          "F-35685EC"
+        ],
+        "shown": false
+      }
+    ]
+  }
+}
