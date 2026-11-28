@@ -24,20 +24,32 @@ def main():
     check(hit['status']=='matches' and hit['candidates'][0]['id']==example['target_id'],
           f"The semantic worked example ranks {example['target_id']} first.")
     request = dict(visible, method="D", metadata=False)
-    def check_payload(query, candidates):
-        assert set(query) == {"text"} and len(candidates) == 5
+    from deepseek_review import validate_ranking
+    records = sorted(demo.records)
+    ids = records[-5:]
+    def check_payload(query, candidates, fields):
+        assert set(query) == {"text"} and fields == ("text",)
+        assert [r["id"] for r in candidates] == records
         assert all(set(r) == {"id", "text"} for r in candidates)
-        return [candidates[-1]["id"]]
-    with patch("demo.review", side_effect=check_payload) as stub:
-        reviewed = demo.search(request)
-        check(reviewed["method"] == "D" and len(reviewed["candidates"]) == 1 and stub.call_count == 1,
-              "DeepSeek adapter displays the selected record and respects text-only mode (mock).")
-    with patch("demo.review", return_value=[]) as stub:
-        check(demo.search(request)["status"] == "low", "An empty review produces a warning (mock).")
-        check(demo.search(dict(request,browse_tentative=True))["status"] == "tentative" and stub.call_count == 1,
-              "Manual browsing uses local candidates without another API call.")
-    with patch("demo.review", side_effect=ReviewError("Key unavailable")):
-        check(demo.search(request)["status"] == "unavailable", "An API failure is labelled explicitly (mock).")
+        return ids, 1
+    isolated = Demo(root, engine_type=lambda *args, **kw: (_ for _ in ()).throw(AssertionError("Local retrieval used")))
+    with patch("demo.search_registry", side_effect=check_payload) as stub:
+        result = isolated.search(request)
+        check([c["id"] for c in result["ranked"]] == ids and
+              [c["id"] for c in result["candidates"]] == ids[:1] and stub.call_count == 1,
+              "Independent cloud search receives the entire text-only registry without a local engine (mock).")
+    with patch("demo.search_registry", return_value=(ids, 0)):
+        result = isolated.search(request)
+        check(result["status"] == "low" and len(result["ranked"]) == 5 and not result["candidates"],
+              "An abstention keeps the cloud model's own ranking for manual inspection.")
+    for bad, count in [(ids[:3], 1), (ids[:4]+ids[:1], 1), (ids[:4]+["unknown"], 1), (ids, 6), (ids, True)]:
+        try:
+            validate_ranking({"ranked_ids":bad,"show_count":count}, list(demo.records.values()))
+        except ValueError:
+            continue
+        raise AssertionError("Invalid ranking accepted")
+    with patch("demo.search_registry", side_effect=ReviewError("Key unavailable")):
+        check(isolated.search(request)["status"] == "unavailable", "API errors are separate from abstentions.")
     query = dict(text='a box for my packed meal', method='A', metadata=False)
     first = demo.search(query)
     check(first['status']=='low' and not first['candidates'],

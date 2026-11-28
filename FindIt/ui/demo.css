@@ -121,3 +121,15 @@ button.browse { color: #644318; text-decoration: underline; text-underline-offse
 .model-options input:checked + span { background: var(--blue); color: white }
 .model-options input:focus-visible + span { outline: 3px solid #6296e2; outline-offset: 1px }
 #model-help { margin: 6px 0 0; font-size: 13px; color: var(--muted) }
+
+.compare-button { margin-top:10px; width:100%; }
+.compare-help { font-size:12px; line-height:1.45; color:var(--muted); margin:7px 0 0; }
+#pair:not([hidden]) { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; margin:16px 0; }
+.pair-panel { min-width:0; border-top:3px solid var(--blue); padding:10px; background:#f6f8fa; }
+.pair-panel h3 { margin:0; }
+.pair-panel ol { padding-left:1.4em; }
+.pair-panel li { border-top:1px solid #dae0e5; padding:8px 0; }
+.pair-panel li p,.pair-stat { font-size:14px; margin:4px 0; }
+.pair-panel strong { font-size:14px; overflow-wrap:anywhere; }
+.pair-panel .choice { display:block; font-size:12px; color:#38536c; }
+@media(max-width:550px) { #pair:not([hidden]) { grid-template-columns:1fr; } }

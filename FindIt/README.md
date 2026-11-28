@@ -4,13 +4,13 @@ The local prototype searches a synthetic campus lost-and-found registry. A user 
 
 ## Run
 
-On the prepared Mac, open the Start_FindIt.command launcher one folder above this directory. Open **Browse example reports**, choose #307 and press **Use this report**. Search with MiniLM, then select DeepSeek Flash and press Search again with the same details. Keywords is available as the local baseline. On another machine, use Python 3.12 and follow MODEL.md to install requirements and the pinned weights. Start the interface with:
+On the prepared Mac, open the Start_FindIt.command launcher one folder above this directory. Open **Browse example reports**, choose #307 and press **Use this report**. Click **Compare MiniLM and DeepSeek** for two independent rankings. Each column marks automatically displayed and tentative records. Keywords is available as the local baseline. On another machine, use Python 3.12 and follow MODEL.md to install requirements and the pinned weights. Start the interface with:
 
 ```sh
 python demo.py --open
 ```
 
-Use Ctrl-C in Terminal to stop. Keywords and MiniLM run locally. The optional DeepSeek Flash mode reviews the same five MiniLM candidates via the provider API. Use synthetic descriptions only. Configure the private key by opening Configure_DeepSeek.command, entering the value after DEEPSEEK_API_KEY= and saving. The server rereads the file on each API search. On other systems set DEEPSEEK_API_KEY in the server environment.
+Use Ctrl-C in Terminal to stop. Keywords and MiniLM run locally. The optional DeepSeek Flash mode ranks the full synthetic registry through the provider API. A comparison makes one paid API request. Use synthetic descriptions only. Configure the private key by opening Configure_DeepSeek.command, entering the value after DEEPSEEK_API_KEY= and saving. The server rereads the file on each API search. On other systems set DEEPSEEK_API_KEY in the server environment.
 
 ## Reproduce the experiments
 
@@ -45,6 +45,8 @@ The test registry has 480 synthetic items. Raw Recall@5 measures whether each li
 
 With fields enabled, local Keywords ranks 441/576 known targets in the top five and displays 267/576. It shows candidates on 40/144 absent queries. MiniLM ranks 500/576 in the top five and displays 151/576, with 6/144 absent queries showing a shortlist. The original held-out examples form half of the expanded benchmark.
 
-The separate DeepSeek pilot uses the same 16 reports and identical candidate retrieval for both models. With fields enabled, MiniLM automatically showed the correct target on 5/12 known queries and gave 1/4 absent queries a shortlist. DeepSeek showed the correct target on 12/12 and gave 2/4 absent queries a shortlist. The paired logs are in results/deepseek_pilot.json. A small pilot cannot establish performance on all 720 test queries. Run `python compare_deepseek.py` to repeat the 16 paid API calls. Run `python quick_check.py` for an offline smoke test.
+On a fixed pilot of 12 known-item and 4 absent-item queries, both methods independently searched all 480 records with the same fields. MiniLM ranked the target in its first five on 12/12 known cases and displayed it on 5/12. DeepSeek ranked it on 11/12 and displayed it on 9/12. False alerts were 1/4 for MiniLM and 3/4 for DeepSeek. Median request times with a warm local index were 0.0034 s and 0.8601 s respectively, including network time for DeepSeek. An initial run with opaque ID strings stopped on its fourth API response after a format validation failure. We switched to integer row references and reran the full panel. All 16 final responses passed validation. The pilot supports descriptive comparisons only. See **results/independent_pilot.json** for all query IDs, both rankings, displays and timings. The earlier **results/deepseek_pilot.json** records the historical shortlist reranker.
+
+Run `python compare_deepseek.py` for a new 16-call paired run, or `python quick_check.py` for an offline smoke test.
 
 Rebuild the candidate index with `python registry_index.py`. For local timing and the same-generator replication, use `python benchmark_upgrade.py --timing --replication`. The earlier development snapshots upgrade_accuracy.json, upgrade_interim.json, additional_english_queries.json and worked_example.json predate the expansion. The two screenshots in results/ show the current browser interface.

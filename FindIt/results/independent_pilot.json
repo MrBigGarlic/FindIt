@@ -1,0 +1,534 @@
+{
+  "model": "deepseek-flash",
+  "registry_size": 480,
+  "sampling_seed": 234027,
+  "scope": "Paired synthetic pilot, 12 known and 4 absent, metadata enabled. Both independently rank all held-out records with the same visible fields. Local index warmed. Requests are serial and timing includes network time for the API.",
+  "summary": {
+    "B": {
+      "known": 12,
+      "absent": 4,
+      "raw_hits": 12,
+      "shown_correct": 5,
+      "false_alerts": 1,
+      "unavailable": 0,
+      "median_seconds": 0.0034
+    },
+    "D": {
+      "known": 12,
+      "absent": 4,
+      "raw_hits": 11,
+      "shown_correct": 9,
+      "false_alerts": 3,
+      "unavailable": 0,
+      "median_seconds": 0.8601
+    }
+  },
+  "queries": [
+    {
+      "query_id": "Q-7192EC4",
+      "target_id": "F-AB7E2F4",
+      "B": {
+        "shown": [
+          "F-AB7E2F4",
+          "F-B553828",
+          "F-AF1E215",
+          "F-2B7E158",
+          "F-65333AE"
+        ],
+        "ranked": [
+          "F-AB7E2F4",
+          "F-B553828",
+          "F-AF1E215",
+          "F-2B7E158",
+          "F-65333AE"
+        ],
+        "seconds": 0.002
+      },
+      "D": {
+        "shown": [
+          "F-AB7E2F4",
+          "F-A36FA31"
+        ],
+        "ranked": [
+          "F-AB7E2F4",
+          "F-A36FA31",
+          "F-AC6F73E",
+          "F-03341F4",
+          "F-E25289F"
+        ],
+        "seconds": 0.8044
+      }
+    },
+    {
+      "query_id": "Q-D82AC20",
+      "target_id": "F-A071C2F",
+      "B": {
+        "shown": [
+          "F-A071C2F",
+          "F-4B9474B",
+          "F-C307B3C",
+          "F-4F1BD50",
+          "F-04CAEA2"
+        ],
+        "ranked": [
+          "F-A071C2F",
+          "F-4B9474B",
+          "F-C307B3C",
+          "F-4F1BD50",
+          "F-04CAEA2"
+        ],
+        "seconds": 0.0026
+      },
+      "D": {
+        "shown": [
+          "F-4B9474B",
+          "F-C307B3C"
+        ],
+        "ranked": [
+          "F-4B9474B",
+          "F-C307B3C",
+          "F-A071C2F",
+          "F-69A583D",
+          "F-EE3E5E3"
+        ],
+        "seconds": 1.1567
+      }
+    },
+    {
+      "query_id": "Q-4BFBEEC",
+      "target_id": "F-7B8BA52",
+      "B": {
+        "shown": [],
+        "ranked": [
+          "F-18607A9",
+          "F-62859A9",
+          "F-2B9CF3D",
+          "F-7B8BA52",
+          "F-6A91FD6"
+        ],
+        "seconds": 0.0027
+      },
+      "D": {
+        "shown": [
+          "F-62859A9",
+          "F-18607A9"
+        ],
+        "ranked": [
+          "F-62859A9",
+          "F-18607A9",
+          "F-2B9CF3D",
+          "F-6A91FD6",
+          "F-DC7E842"
+        ],
+        "seconds": 0.7011
+      }
+    },
+    {
+      "query_id": "Q-9C05745",
+      "target_id": null,
+      "B": {
+        "shown": [],
+        "ranked": [
+          "F-FEE84BE",
+          "F-653375C",
+          "F-C2941A9",
+          "F-A7D5E5C",
+          "F-5C8CB6B"
+        ],
+        "seconds": 0.0051
+      },
+      "D": {
+        "shown": [],
+        "ranked": [
+          "F-0037B07",
+          "F-03A7342",
+          "F-779382C",
+          "F-E69D0EB",
+          "F-1C1837F"
+        ],
+        "seconds": 0.8654
+      }
+    },
+    {
+      "query_id": "Q-9D59A29",
+      "target_id": null,
+      "B": {
+        "shown": [],
+        "ranked": [
+          "F-0332599",
+          "F-C38C344",
+          "F-B8BBB07",
+          "F-1D3343A",
+          "F-9284877"
+        ],
+        "seconds": 0.0035
+      },
+      "D": {
+        "shown": [
+          "F-1D3343A",
+          "F-DF51E1A",
+          "F-7B7878A"
+        ],
+        "ranked": [
+          "F-1D3343A",
+          "F-DF51E1A",
+          "F-7B7878A",
+          "F-9284877",
+          "F-B553828"
+        ],
+        "seconds": 0.8548
+      }
+    },
+    {
+      "query_id": "Q-6F55EDA",
+      "target_id": "F-3AB788D",
+      "B": {
+        "shown": [],
+        "ranked": [
+          "F-3AB788D",
+          "F-672A8EE",
+          "F-7456974",
+          "F-C85E4AB",
+          "F-FE1CEAA"
+        ],
+        "seconds": 0.0077
+      },
+      "D": {
+        "shown": [
+          "F-3AB788D",
+          "F-FE1CEAA"
+        ],
+        "ranked": [
+          "F-3AB788D",
+          "F-FE1CEAA",
+          "F-672A8EE",
+          "F-7456974",
+          "F-17D4433"
+        ],
+        "seconds": 1.3321
+      }
+    },
+    {
+      "query_id": "Q-B7BAD7F",
+      "target_id": "F-CC05498",
+      "B": {
+        "shown": [
+          "F-CC05498",
+          "F-AEC6647",
+          "F-0B06BCB",
+          "F-16D217F",
+          "F-4213478"
+        ],
+        "ranked": [
+          "F-CC05498",
+          "F-AEC6647",
+          "F-0B06BCB",
+          "F-16D217F",
+          "F-4213478"
+        ],
+        "seconds": 0.0079
+      },
+      "D": {
+        "shown": [
+          "F-CC05498",
+          "F-AEC6647",
+          "F-20F7510"
+        ],
+        "ranked": [
+          "F-CC05498",
+          "F-AEC6647",
+          "F-20F7510",
+          "F-2B7E158",
+          "F-0B06BCB"
+        ],
+        "seconds": 0.745
+      }
+    },
+    {
+      "query_id": "Q-52594DA",
+      "target_id": "F-0B910F7",
+      "B": {
+        "shown": [],
+        "ranked": [
+          "F-0B910F7",
+          "F-792DC14",
+          "F-0C3FEB9",
+          "F-FEE84BE",
+          "F-61EB3F1"
+        ],
+        "seconds": 0.0034
+      },
+      "D": {
+        "shown": [
+          "F-0B910F7",
+          "F-61EB3F1",
+          "F-792DC14",
+          "F-7035D45",
+          "F-EE6152B"
+        ],
+        "ranked": [
+          "F-0B910F7",
+          "F-61EB3F1",
+          "F-792DC14",
+          "F-7035D45",
+          "F-EE6152B"
+        ],
+        "seconds": 0.927
+      }
+    },
+    {
+      "query_id": "Q-6BC9799",
+      "target_id": null,
+      "B": {
+        "shown": [],
+        "ranked": [
+          "F-E26F599",
+          "F-77DEF79",
+          "F-F35FC42",
+          "F-C5EC5FD",
+          "F-514DA5B"
+        ],
+        "seconds": 0.0053
+      },
+      "D": {
+        "shown": [
+          "F-886B9AB",
+          "F-E26F599",
+          "F-F35FC42"
+        ],
+        "ranked": [
+          "F-886B9AB",
+          "F-E26F599",
+          "F-F35FC42",
+          "F-C5EC5FD",
+          "F-94B0A2B"
+        ],
+        "seconds": 1.08
+      }
+    },
+    {
+      "query_id": "Q-DE1DA29",
+      "target_id": "F-0B9B373",
+      "B": {
+        "shown": [],
+        "ranked": [
+          "F-0B9B373",
+          "F-915DD7D",
+          "F-F83BCE8",
+          "F-766EC1F",
+          "F-1C1837F"
+        ],
+        "seconds": 0.0074
+      },
+      "D": {
+        "shown": [
+          "F-0B9B373",
+          "F-29A06C2"
+        ],
+        "ranked": [
+          "F-0B9B373",
+          "F-29A06C2",
+          "F-DEA8F79",
+          "F-F132803",
+          "F-F3C83B4"
+        ],
+        "seconds": 0.7217
+      }
+    },
+    {
+      "query_id": "Q-0C6D607",
+      "target_id": "F-146B5F7",
+      "B": {
+        "shown": [],
+        "ranked": [
+          "F-146B5F7",
+          "F-F822B2C",
+          "F-A843E9D",
+          "F-7CC7C83",
+          "F-09C38C8"
+        ],
+        "seconds": 0.0031
+      },
+      "D": {
+        "shown": [],
+        "ranked": [
+          "F-146B5F7",
+          "F-7CC7C83",
+          "F-A843E9D",
+          "F-F822B2C",
+          "F-860CAB9"
+        ],
+        "seconds": 0.7766
+      }
+    },
+    {
+      "query_id": "Q-2E0D028",
+      "target_id": "F-5414440",
+      "B": {
+        "shown": [],
+        "ranked": [
+          "F-5414440",
+          "F-F32087D",
+          "F-9EC1A5D",
+          "F-E1476A7",
+          "F-0B5223D"
+        ],
+        "seconds": 0.0034
+      },
+      "D": {
+        "shown": [
+          "F-5414440",
+          "F-CA7A21D",
+          "F-E1476A7",
+          "F-D05A661",
+          "F-F32087D"
+        ],
+        "ranked": [
+          "F-5414440",
+          "F-CA7A21D",
+          "F-E1476A7",
+          "F-D05A661",
+          "F-F32087D"
+        ],
+        "seconds": 0.8924
+      }
+    },
+    {
+      "query_id": "Q-E724AC0",
+      "target_id": null,
+      "B": {
+        "shown": [
+          "F-9284877",
+          "F-1D3343A",
+          "F-0332599",
+          "F-65333AE",
+          "F-7B7878A"
+        ],
+        "ranked": [
+          "F-9284877",
+          "F-1D3343A",
+          "F-0332599",
+          "F-65333AE",
+          "F-7B7878A"
+        ],
+        "seconds": 0.0036
+      },
+      "D": {
+        "shown": [
+          "F-B553828",
+          "F-9284877",
+          "F-65333AE"
+        ],
+        "ranked": [
+          "F-B553828",
+          "F-9284877",
+          "F-65333AE",
+          "F-DF51E1A",
+          "F-1D3343A"
+        ],
+        "seconds": 0.7604
+      }
+    },
+    {
+      "query_id": "Q-5E00650",
+      "target_id": "F-9C32332",
+      "B": {
+        "shown": [
+          "F-9C32332",
+          "F-3E068E7",
+          "F-AD54E47",
+          "F-D06B339",
+          "F-A957572"
+        ],
+        "ranked": [
+          "F-9C32332",
+          "F-3E068E7",
+          "F-AD54E47",
+          "F-D06B339",
+          "F-A957572"
+        ],
+        "seconds": 0.0025
+      },
+      "D": {
+        "shown": [
+          "F-AD54E47",
+          "F-9C32332"
+        ],
+        "ranked": [
+          "F-AD54E47",
+          "F-9C32332",
+          "F-3E068E7",
+          "F-D06B339",
+          "F-5198BA0"
+        ],
+        "seconds": 1.2336
+      }
+    },
+    {
+      "query_id": "Q-2975053",
+      "target_id": "F-9BF7C95",
+      "B": {
+        "shown": [],
+        "ranked": [
+          "F-9BF7C95",
+          "F-2415F06",
+          "F-C2941A9",
+          "F-5CE8721",
+          "F-BF64856"
+        ],
+        "seconds": 0.0027
+      },
+      "D": {
+        "shown": [
+          "F-766EC1F",
+          "F-9BF7C95",
+          "F-2415F06"
+        ],
+        "ranked": [
+          "F-766EC1F",
+          "F-9BF7C95",
+          "F-2415F06",
+          "F-61EB3F1",
+          "F-BE9479D"
+        ],
+        "seconds": 0.7154
+      }
+    },
+    {
+      "query_id": "Q-2727652",
+      "target_id": "F-B8BBB07",
+      "B": {
+        "shown": [
+          "F-B8BBB07",
+          "F-35C8D4F",
+          "F-296ED68",
+          "F-166EBDD",
+          "F-570DD9B"
+        ],
+        "ranked": [
+          "F-B8BBB07",
+          "F-35C8D4F",
+          "F-296ED68",
+          "F-166EBDD",
+          "F-570DD9B"
+        ],
+        "seconds": 0.0029
+      },
+      "D": {
+        "shown": [
+          "F-B8BBB07",
+          "F-166EBDD",
+          "F-49F4E6D"
+        ],
+        "ranked": [
+          "F-B8BBB07",
+          "F-166EBDD",
+          "F-49F4E6D",
+          "F-7B7878A",
+          "F-79BB8D3"
+        ],
+        "seconds": 1.2827
+      }
+    }
+  ]
+}

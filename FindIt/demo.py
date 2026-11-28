@@ -7,7 +7,7 @@ import mimetypes
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from threading import BoundedSemaphore, Lock
-from deepseek_review import review, ReviewError
+from deepseek_review import search_registry, ReviewError
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -59,6 +59,20 @@ class Demo:
             pass
         return None
 
+    def cloud_search(self, query, metadata):
+        fields = FEATURES if metadata else ("text",)
+        visible = {k: query[k] for k in fields if query[k] is not None}
+        records = [{k: self.records[i][k] for k in ("id", *fields)} for i in sorted(self.records)]
+        if not self.review_slot.acquire(blocking=False):
+            raise ReviewError("DeepSeek is busy. Try again shortly.")
+        try:
+            ids, count = search_registry(visible, records, fields)
+        finally:
+            self.review_slot.release()
+        ranked = [{**self.records[i], "evidence": {}} for i in ids]
+        return {"status": "matches" if count else "low", "method": "D",
+                "policy": None, "ranked": ranked, "candidates": ranked[:count]}
+
     def search(self, request):
         if not isinstance(request, dict):
             raise ValueError("Enter a lost-item description.")
@@ -84,7 +98,14 @@ class Demo:
                 if type(day) is not int or not 0 <= day <= 365:
                     raise ValueError("Day must be a whole number from 0 to 365.")
                 q["day"] = day
-        local = "B" if method == "D" else method
+        if method == "D":
+            if request.get("browse_tentative") is True:
+                raise ValueError("Browse the ranking returned by your last DeepSeek search.")
+            try:
+                return self.cloud_search(q, metadata)
+            except ReviewError as exc:
+                return {"status": "unavailable", "method": "D", "message": str(exc), "candidates": []}
+        local = method
         policy = self.policy(local, metadata)
         if policy is None:
             return {"status": "unavailable", "message": f"Method {method} has no valid saved score and gap thresholds for this setting. Run its evaluation first.", "candidates": []}
@@ -104,36 +125,10 @@ class Demo:
         score = float(ranked[0]["score"])
         gap = score - float(ranked[1]["score"])
         show = score >= policy["score"] and gap >= policy["gap"]
-        selected = ranked
-        if method == "D":
-            # Tentative browsing explicitly shows the local shortlist. It never spends another call.
-            if request.get("browse_tentative") is True:
-                show = False
-            else:
-                fields = FEATURES if metadata else ("text",)
-                visible = {k: q[k] for k in fields if q[k] is not None}
-                pool = [{k: self.records[row["id"]][k] for k in ("id", *fields)
-                         if self.records[row["id"]][k] is not None} for row in ranked]
-                if not self.review_slot.acquire(blocking=False):
-                    return {"status": "unavailable", "method": method, "message": "DeepSeek is busy. Try again shortly.", "candidates": []}
-                try:
-                    ids = review(visible, pool)
-                except ReviewError as exc:
-                    return {"status": "unavailable", "method": method, "message": str(exc), "candidates": []}
-                finally:
-                    self.review_slot.release()
-                indexed = {item["id"]: item for item in ranked}
-                selected = [indexed[i] for i in ids]
-                show = bool(selected)
-        # A user may inspect an ambiguous shortlist manually after a warning.
         browse = request.get("browse_tentative") is True and not show
         status = "matches" if show else "tentative" if browse else "low"
-        candidates = []
-        if show or browse:
-            for item in (ranked if browse else selected)[:5]:
-                record = self.records[item["id"]]
-                candidates.append({**record, "score": float(item["score"]), "text_score": float(item["text_score"]),
-                                   "evidence": item["evidence"] if metadata else []})
+        cards = [{**self.records[item["id"]], **item} for item in ranked]
+        candidates = cards if show or browse else []
         follow_up = None
         if status == "low" and metadata and request.get("allow_follow_up", True) is True:
             from clarify import choose_field
@@ -141,8 +136,8 @@ class Demo:
             field = choose_field([self.records[hit["id"]] for hit in ranked[:5]], asked=supplied)
             if field in FEATURES[1:] and field not in supplied:
                 follow_up = field
-        return {"status": status, "method": method, "policy": None if method == "D" else policy, "follow_up": follow_up,
-                "score": score, "gap": gap, "candidates": candidates}
+        return {"status": status, "method": method, "policy": policy, "follow_up": follow_up,
+                "score": score, "gap": gap, "ranked": cards, "candidates": candidates}
 
 
 class Handler(BaseHTTPRequestHandler):

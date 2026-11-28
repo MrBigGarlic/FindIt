@@ -50,6 +50,8 @@
             <div><label for="day">Day in sample timeline</label><input id="day" type="number" min="0" max="365" placeholder="Unknown"></div>
           </div></fieldset>
           <button id="search" class="primary" type="submit" disabled>Search the registry <kbd id="shortcut" aria-hidden="true">Ctrl ↵</kbd></button>
+          <button id="compare" class="light compare-button" type="submit" disabled>Compare MiniLM and DeepSeek</button>
+          <p class="compare-help">Comparison sends this report and the full synthetic registry to DeepSeek. Use fictional reports only.</p>
         </form>
       </section>
       <section class="results" id="results" aria-labelledby="result-heading" aria-busy="false">
@@ -63,6 +65,7 @@
           </div>
         </div>
         <dl id="metrics" hidden></dl>
+        <div id="pair" hidden></div>
         <ol id="list"></ol>
       </section>
     </div>

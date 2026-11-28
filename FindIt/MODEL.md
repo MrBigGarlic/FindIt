@@ -1,6 +1,6 @@
 # Local search setup
 
-Use Python 3.12 and a virtual environment. Method A needs NumPy. Method B additionally needs ONNX Runtime, the tokenizer package, and a one-time model download. Keywords and MiniLM run locally. DeepSeek mode sends the fictional query and its five MiniLM candidates to the provider.
+Use Python 3.12 and a virtual environment. Method A needs NumPy. Method B additionally needs ONNX Runtime, the tokenizer package, and a one-time model download. Keywords and MiniLM run locally. DeepSeek mode sends the fictional query and the complete synthetic test registry to the provider.
 
 ```sh
 python3.12 -m venv .venv
@@ -29,8 +29,10 @@ The expanded development partition contains 240 records and 240 reports. The ran
 
 Four separate calibration pools each contain 480 registry records and 720 reports. Each is disjoint in item IDs and simulated identifying profiles from the main data and the other calibration pools. Across the four pools there are 2,304 known queries and 576 absent queries. The display gate maximizes correct displays subject to at most 6% false alerts overall and 10% per pool. The new MiniLM score/gap settings are 0.73/0.04 with structured fields and 0.78/0.04 for text only. The lexical thresholds are estimated separately on development queries.
 
-## DeepSeek review
+## Independent DeepSeek retrieval
 
-DeepSeek V4.1 Flash (API alias `deepseek-flash`) reviews the local MiniLM top five on explicit search. Its ordered selection can be empty. The application validates candidate IDs before displaying anything and reports provider errors separately. DeepSeek cannot recover a target absent from its five inputs. The scores on its cards come from MiniLM. The provider receives no answer key. Only synthetic reports belong in this mode.
+DeepSeek Flash receives the same test registry as MiniLM. All 480 records are ordered by opaque registry ID and represented with short row numbers. The server sends the selected fields, without target labels, local ranks or model scores. In text-only mode it sends only the descriptions and row numbers. The API returns five ranked rows and how many leading records have enough support for automatic display. The server validates count, uniqueness and range, then maps rows back to registry IDs. Tentative browsing reuses that model’s own response.
 
-The backend reads DEEPSEEK_API_KEY or the local file ~/.config/findit/deepseek.env. On macOS, Configure_DeepSeek.command opens that file in TextEdit. Set the variable in the server environment on other systems. Configuration is outside the project. The optional compare_deepseek.py script runs 16 paid calls on a fixed synthetic sample. See results/deepseek_pilot.json for this run.
+Use **Compare MiniLM and DeepSeek** to issue one local search and one paid API search for identical inputs. The results show rank, display decision and elapsed browser time. A provider failure appears separately from an abstention. For a repeatable comparison, run `python compare_deepseek.py`. It uses a fixed sample of 16 synthetic queries. Save logs before starting another run to retain separate measurements.
+
+The backend reads DEEPSEEK_API_KEY or the local file ~/.config/findit/deepseek.env. On macOS, Configure_DeepSeek.command opens that file in TextEdit. Configuration is outside the project. See results/independent_pilot.json for the full-registry paired run and results/deepseek_pilot.json for the historical five-candidate reranking experiment.
